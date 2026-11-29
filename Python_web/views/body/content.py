@@ -5,6 +5,8 @@ from Python_web.styles.const import Const
 from Python_web.styles.colors import TextColor
 from Python_web.components.sections import Section
 from Python_web.components.timeline import timeline 
+from Python_web.components.project_card import Project_Card
+from Python_web.styles.const import Project as Project
 
 
 def content () -> rx.Component:
@@ -21,7 +23,7 @@ def content () -> rx.Component:
 
         title("Featured Projects"), # Se actualizara cuando se agreguen proyectos
         rx.grid(
-            rx.card(),
+            rx.card(Project_Card("My Website","2026 - Actualidad","Sitio web personal y portafolio interactivo desarollado completamente en Python utilizando Reflex. Implementa una arquitectura moderna de componentes reactivos, diseño responsivo y despliegue optimizado en producción.",["Python","Reflex","FastAPI"], Project.PROJECT_ONE.value)),
             columns=rx.breakpoints(initial="1", sm="1"),
             spacing="3",
             width="100%",
@@ -31,7 +33,7 @@ def content () -> rx.Component:
         title("Academic Background"),
         rx.grid(
         rx.card(timeline("Instituto Tecnológico de Celaya","Ingeniería en Sistemas Computacionales","Agosto 2024 - Actualidad","Tecno.png")),
-        columns=rx.breakpoints(initial="1", sm="1"), # Al ir agregando certificados, estudio, etc se cambia sm="2"
+        columns=rx.breakpoints(initial="1", sm="1"), # Al ir agregando certificados, estudios, etc se cambia sm="2"
         spacing="3",
         width="100%",
         align="start"

@@ -12,8 +12,12 @@ def link_button (title: str, url: str, image: str) -> rx.Component:
                     height = Size.BIG.value,
                     alt=title
                 ),
-                rx.text(title, style = styles.button_tittle_style),
-            )
+                rx.text(title, style={**styles.button_tittle_style, "white_space": "nowrap"}),
+                align="center",
+                justify="center",
+                width="100%",
+            ),
+            width="100%",
         ),
         href=url,
         is_external= True,
