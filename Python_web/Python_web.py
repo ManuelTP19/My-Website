@@ -6,8 +6,8 @@ from Python_web.views.body.content import content
 import Python_web.styles.styles as styles
 from Python_web.styles.styles import Size
 
-class State (rx.State):
-    pass
+#class State (rx.State):
+    #pass
 
 
 def index () -> rx.Component:

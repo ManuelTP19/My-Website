@@ -23,7 +23,7 @@ def content () -> rx.Component:
 
         title("Featured Projects"), # Se actualizara cuando se agreguen proyectos
         rx.grid(
-            rx.card(Project_Card("My Website","2026 - Actualidad","Sitio web personal y portafolio interactivo desarollado completamente en Python utilizando Reflex. Implementa una arquitectura moderna de componentes reactivos, diseño responsivo y despliegue optimizado en producción.",["Python","Reflex","FastAPI"], Project.PROJECT_ONE.value)),
+            rx.card(Project_Card("My Website","2026","Sitio web personal y portafolio interactivo desarollado completamente en Python utilizando Reflex. Implementa una arquitectura moderna de componentes reactivos, diseño responsivo y despliegue optimizado en producción.",["Python","Reflex","FastAPI"], Project.PROJECT_ONE.value)),
             columns=rx.breakpoints(initial="1", sm="1"),
             spacing="3",
             width="100%",
