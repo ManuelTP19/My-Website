@@ -13,6 +13,7 @@ MAX_WIDTH = "680px"
 STYLESHEETS = [
         "https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap",
         "https://fonts.googleapis.com/css2?family=Comfortaa:wght@500&display=swap",
+        "/custom.css"
     ]
 
 

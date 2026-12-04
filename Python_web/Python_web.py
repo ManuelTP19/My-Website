@@ -31,7 +31,10 @@ def index () -> rx.Component:
 
 app = rx.App(
     stylesheets=styles.STYLESHEETS,   
-    style=styles.BASE_STYLES
+    style=styles.BASE_STYLES,
+    head_components=[
+        rx.el.link(rel="icon", href="/logo_v2.png", type="image/png"),
+    ],
 )
 app.add_page(
     index,

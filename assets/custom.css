@@ -1,0 +1,8 @@
+[data-sonner-toaster],
+[data-sonner-toast],
+section[aria-label*="Notifications"],
+div[title*="Connection"],
+[title*="Connection Error"],
+a[href*="reflex.dev"] {
+    display: none !important;
+}
