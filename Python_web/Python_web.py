@@ -1,8 +1,8 @@
 import reflex as rx
 from Python_web.components.navbar import navbar
 from Python_web.components.footer import footer
-from Python_web.views.header.header import header
-from Python_web.views.body.content import content
+from Python_web.views.header import header
+from Python_web.views.content import content
 import Python_web.styles.styles as styles
 from Python_web.styles.styles import Size
 
@@ -40,4 +40,3 @@ app.add_page(
     index,
     title="Mane | El codigo es poesía"
 )
-app._compile()
