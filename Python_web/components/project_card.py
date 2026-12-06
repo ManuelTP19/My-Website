@@ -4,7 +4,7 @@ from Python_web.styles.colors import Color as Color
 from Python_web.styles.styles import Size as Size
 from Python_web.components.link_button import link_button
 
-def Project_Card (title: str, sub_text: str, body: str, tags: list[str], project_url: str) -> rx.Component: 
+def Project_Card (title: str, sub_text: str, body: str, tags: list[str], project_url: str, btn_text: str = "Ver Proyecto") -> rx.Component: 
     return rx.vstack(
         rx.hstack(
             rx.text(title, # Title (Titulo del proyecto)
