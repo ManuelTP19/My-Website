@@ -16,7 +16,7 @@ from Python_web.views.routes import Routes
 )
 def index () -> rx.Component:
    return rx.box (
-    navbar(),
+    navbar("es"),
     rx.center(
         rx.vstack(   
             header("es"),
