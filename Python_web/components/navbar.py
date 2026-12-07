@@ -3,6 +3,7 @@ import Python_web.styles.styles as styles
 from Python_web.styles.styles import Size
 from Python_web.styles.colors import Color as Color 
 from Python_web.views.translations import TEXTS
+from Python_web.components.feedback_button import feedback_button
 from Python_web.components.translate_button import lang_button 
 
 
@@ -18,6 +19,7 @@ def navbar(lang: str = "es") -> rx.Component:
         ),
         rx.spacer(),
         lang_button(t["nav_lang_label"], t["nav_lang_href"]),
+        feedback_button(t["nav_feedback_tooltip"],"https://github.com"),
         position="sticky",
         bg=Color.CONTENT.value,
         padding_x=Size.DEFAULT.value,
