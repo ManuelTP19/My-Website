@@ -19,7 +19,7 @@ def navbar(lang: str = "es") -> rx.Component:
         ),
         rx.spacer(),
         lang_button(t["nav_lang_label"], t["nav_lang_href"]),
-        feedback_button(t["nav_feedback_tooltip"],"https://github.com"),
+        feedback_button(t["nav_feedback_tooltip"],t["nav_feedback_href"]),
         position="sticky",
         bg=Color.CONTENT.value,
         padding_x=Size.DEFAULT.value,

@@ -4,6 +4,7 @@ TEXTS = {
         "nav_lang_label": "EN",
         "nav_lang_href": Routes.INDEX_EN.value,
         "nav_feedback_tooltip": "Comentarios",
+        "nav_feedback_href": Routes.FEEDBACK.value,
         # Header & Stats
         "stat_semester_num": "5to",
         "stat_semester_label": "Semestre",
@@ -37,6 +38,7 @@ TEXTS = {
         "nav_lang_label": "ES",
         "nav_lang_href": Routes.INDEX.value,
         "nav_feedback_tooltip": "Feedback",
+        "nav_feedback_href": Routes.FEEDBACK_EN.value,
         # Header & Stats
         "stat_semester_num": "5th",
         "stat_semester_label": "Semester",

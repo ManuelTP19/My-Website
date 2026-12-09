@@ -28,7 +28,7 @@ def feedback_button(tooltip: str, href: str) -> rx.Component:
                 },
             ),
             href=href,
-            is_external=True,
+            is_external=False,
         ),
         content=tooltip
     )
