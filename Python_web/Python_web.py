@@ -1,6 +1,7 @@
 import reflex as rx
 import Python_web.styles.styles as styles
 from Python_web.pages.index import index, index_en
+from Python_web.pages.feedback import feedback, feedback_en
 
 app = rx.App(
     theme=rx.theme(

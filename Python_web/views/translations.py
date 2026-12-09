@@ -31,6 +31,12 @@ TEXTS = {
         "academic_title": "Formación Académica",
         "academic_degree": "Ingeniería en Sistemas Computacionales",
         "academic_dates": "Agosto 2024 – Actualidad",
+        # Form
+        "feedback_title": "¿Qué se puede mejorar?",
+        "feedback_subtitle": "Tu opinión es muy importante. Por favor, déjame tus comentarios y sugerencias.",
+        "feedback_name_placeholder": "Nombre",
+        "feedback_message_placeholder": "Tu mensaje",
+        "feedback_submit": "Enviar",
         # Footer
         "footer_rights": "José Manuel Trujillo. Todos los derechos reservados.",
     },
@@ -65,6 +71,12 @@ TEXTS = {
         "academic_title": "Academic Background",
         "academic_degree": "B.S. in Computer Systems Engineering",
         "academic_dates": "August 2024 – Present",
+        # Form
+        "feedback_title": "What can be improved?",
+        "feedback_subtitle": "Your feedback matters. Please leave your comments and suggestions.",
+        "feedback_name_placeholder": "Name",
+        "feedback_message_placeholder": "Your message",
+        "feedback_submit": "Send",
         # Footer
         "footer_rights": "José Manuel Trujillo. All rights reserved.",
     },

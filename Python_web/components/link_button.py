@@ -9,7 +9,7 @@ def link_button (title: str, url: str, image: str) -> rx.Component:
                 rx.image(
                     src=image,
                     width = Size.LARGE.value,
-                    height = Size.BIG.value,
+                    height = "Size.BIG.value",
                     alt=title
                 ),
                 rx.text(title, style={**styles.button_tittle_style, "white_space": "nowrap"}),
