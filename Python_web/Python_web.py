@@ -1,7 +1,6 @@
 import reflex as rx
 import Python_web.styles.styles as styles
-from Python_web.pages.index import index
-from Python_web.pages.index_en import index_en
+from Python_web.pages.index import index, index_en
 
 app = rx.App(
     stylesheets=styles.STYLESHEETS,   

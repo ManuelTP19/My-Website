@@ -8,20 +8,14 @@ import Python_web.styles.styles as styles
 from Python_web.styles.styles import Size
 from Python_web.views.routes import Routes
 
-
-@rx.page(
-      route=Routes.INDEX.value,
-      title=utils.title_es,
-      description=utils.description_es,
-)
-def index () -> rx.Component:
+def index_page (lang: str) -> rx.Component:
    return rx.box (
-    navbar("es"),
+    navbar(lang),
     rx.center(
         rx.vstack(   
-            header("es"),
-            content("es"),
-            footer("es"),
+            header(lang),
+            content(lang),
+            footer(lang),
             align="center",
             width="100%",
             max_width= styles.MAX_WIDTH,
@@ -30,3 +24,20 @@ def index () -> rx.Component:
         )
     )
 )
+
+@rx.page(
+      route=Routes.INDEX.value,
+      title=utils.title_es,
+      description=utils.description_es,
+)
+def index() -> rx.Component:
+    return index_page("es")
+
+
+@rx.page(
+    route=Routes.INDEX_EN.value,
+    title=utils.title_en,
+    description=utils.description_en,
+)
+def index_en() -> rx.Component:
+    return index_page("en")
